@@ -17,6 +17,14 @@ Perekam lalu lintas TCP lokal berbasis Android `VpnService` tanpa akses root unt
 3. Pilih menu **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
 4. Setelah selesai, klik **locate** pada notifikasi untuk mengambil file `app-debug.apk` dan pasang di ponsel Android (minimal Android 8.0 / API 26).
 
+## Cara Build APK via GitHub Actions (Tanpa PC)
+
+Proyek ini sudah menyertakan workflow `.github/workflows/build-apk.yml`.
+1. Tekan **Push to GitHub** dari menu pengaturan AI Studio ke repositori GitHub Anda.
+2. Buka repositori tersebut di browser HP, masuk ke tab **Actions**.
+3. Pilih workflow **Build Debug APK** (otomatis berjalan saat push, atau tekan **Run workflow**).
+4. Setelah selesai (centang hijau), buka hasil run tersebut lalu unduh artifact **`KsatriaLog-debug-apk`**, ekstrak file `.zip`-nya, dan pasang `app-debug.apk` di HP Anda.
+
 ## Cara Menggunakan Aplikasi
 
 1. Buka **Ksatria Log**.
