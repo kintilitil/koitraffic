@@ -1,0 +1,6 @@
+{
+  "name": "Ksatria Log",
+  "description": "Perekam lalu lintas TCP lokal berbasis VpnService tanpa root untuk analisis protokol game KsatriaOnline / HSO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

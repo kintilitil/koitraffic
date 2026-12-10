@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Ksatria Log</string>
+    <string name="subtitle_vpn_mode">Perekam Trafik TCP Lokal • Tanpa Root</string>
+
+    <string name="warning_title">Peringatan Keamanan &amp; Privasi</string>
+    <string name="warning_body">File log berisi email dan kata sandi login game dalam bentuk terbaca (opcode 1 LOGIN). Semua log hanya disimpan secara lokal di HP ini dan tidak pernah diunggah ke mana pun. Jangan bagikan file log mentah kepada siapa pun.</string>
+
+    <string name="status_vpn_active">VPN AKTIF</string>
+    <string name="status_vpn_inactive">VPN NONAKTIF</string>
+    <string name="status_no_file">Belum ada file aktif</string>
+    <string name="label_packet_count">Paket</string>
+    <string name="label_bytes_logged">Data Log</string>
+    <string name="label_elapsed_time">Durasi</string>
+
+    <string name="btn_start_recording">MULAI REKAM</string>
+    <string name="btn_stop_recording">HENTIKAN REKAMAN</string>
+
+    <string name="section_settings">Pengaturan Server Game</string>
+    <string name="preset_indo_naga">Indo Naga (54.151.177.35:19129)</string>
+    <string name="preset_alt_server">Alternatif (52.77.175.246:19129)</string>
+    <string name="preset_port_19130">Port 19130</string>
+    <string name="hint_server_ip">IP Server Game</string>
+    <string name="hint_server_port">Port TCP Server</string>
+    <string name="toggle_filter_game_only">Hanya catat trafik server game</string>
+    <string name="hint_filter_game_only">Trafik aplikasi lain tetap diteruskan normal tetapi tidak ditulis ke log.</string>
+    <string name="hint_settings_locked">Hentikan rekaman untuk mengubah IP, port, atau filter.</string>
+    <string name="error_invalid_ip">Alamat IP server tidak valid</string>
+    <string name="error_invalid_port">Port harus antara 1 sampai 65535</string>
+
+    <string name="section_live_packets">Paket Terakhir (Maks. 100)</string>
+    <string name="empty_live_packets">Belum ada paket game tercatat. Mulai rekaman lalu buka game KsatriaOnline.</string>
+
+    <string name="section_log_files">Daftar File Log Tersimpan</string>
+    <string name="empty_log_files">Belum ada file log tersimpan di penyimpanan aplikasi.</string>
+    <string name="badge_recording_now">MEREKAM</string>
+    <string name="cd_share_log">Bagikan atau ekspor file log</string>
+    <string name="cd_save_downloads">Salin file log ke folder Downloads</string>
+    <string name="cd_delete_log">Hapus file log</string>
+
+    <string name="dialog_delete_title">Hapus File Log?</string>
+    <string name="dialog_delete_message">Apakah Anda yakin ingin menghapus %1$s? Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_cancel">Batal</string>
+
+    <string name="dialog_share_warning_title">Konfirmasi Ekspor Log</string>
+    <string name="dialog_share_warning_message">File log ini mungkin berisi kredensial login game (opcode 1). Pastikan Anda hanya membagikannya ke perangkat analisis milik Anda sendiri.</string>
+    <string name="action_continue_share">Lanjutkan Ekspor</string>
+
+    <string name="msg_copied_to_downloads">Berhasil disalin ke Downloads: %1$s</string>
+    <string name="msg_copy_failed">Gagal menyalin ke Downloads: %1$s</string>
+    <string name="msg_file_deleted">File %1$s dihapus</string>
+    <string name="msg_vpn_permission_denied">Izin VPN ditolak. Aktifkan izin VPN untuk mulai merekam.</string>
+    <string name="msg_vpn_start_failed">Gagal memulai antarmuka VPN lokal.</string>
+
+    <string name="notif_channel_name">Perekam Trafik VPN</string>
+    <string name="notif_channel_desc">Notifikasi aktif saat VPN lokal merekam paket game</string>
+    <string name="notif_title">Perekam Trafik Aktif</string>
+    <string name="notif_text_format">%1$s • %2$d paket</string>
+    <string name="notif_action_stop">Hentikan</string>
+</resources>
